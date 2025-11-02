@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UKWRP - United Kingdom Westminster RolePlay</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/loading.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+      <div class="loading-content">
+        <h1>UKWRP</h1>
+        <p class="welcome-text">
+          Are you ready to join the best UK ERLC server ever!?
+        </p>
+        <p class="welcome-subtext">
+          Experience professional roleplay like never before!
+        </p>
+        <button id="join-button" class="join-button">Let's Go!</button>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div id="main-content" class="hidden">
+      <!-- Navigation -->
+      <nav class="navbar">
+        <div class="nav-logo">UKWRP</div>
+        <button id="nav-toggle" class="nav-toggle" aria-label="Open menu">
+          <i class="fas fa-bars"></i>
+        </button>
+        <div class="nav-links">
+          <a href="#home" class="active">Home</a>
+          <a href="#staff">Staff</a>
+          <a href="#announcements">Announcements</a>
+          <a href="#events">Events</a>
+          <a href="#links">Links</a>
+        </div>
+      </nav>
+
+      <!-- Home Section -->
+      <section id="home" class="section active">
+        <div class="main-container">
+          <div class="hero">
+            <div class="hero-content">
+              <h1 class="animate-title">Welcome to UKWRP</h1>
+              <p class="hero-subtitle">
+                United Kingdom Westminster RolePlay Community
+              </p>
+              <div class="hero-cta">
+                <a href="#join" class="cta-button primary"
+                  >Join Our Community</a
+                >
+                <a href="#about" class="cta-button secondary">Learn More</a>
+              </div>
+            </div>
+            <div class="hero-overlay"></div>
+          </div>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+            <h3>Professional Roleplay</h3>
+            <p>
+              Experience authentic British policing with our dedicated emergency
+              response teams
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-car"></i></div>
+            <h3>Diverse Operations</h3>
+            <p>
+              From regular patrols to high-stakes pursuits - experience it all
+              in ERLC
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-users"></i></div>
+            <h3>Growing Community</h3>
+            <p>
+              Join our active community with 5290+ followers and daily
+              operations
+            </p>
+          </div>
+        </div>
+
+        <div class="about-section">
+          <div class="about-content">
+            <h2>About UKWRP</h2>
+            <div class="about-grid">
+              <div class="about-text">
+                <p class="highlight-text">
+                  The Ultimate UK Police Roleplay Experience in ERLC!
+                </p>
+                <p>
+                  Powered by Clockworks UV, UKWRP delivers the most authentic
+                  British emergency response experience. From routine patrols to
+                  intense pursuits, we offer a complete policing experience in
+                  Emergency Response: Liberty County.
+                </p>
+                <ul class="feature-list">
+                  <li>
+                    <span class="accent">Professional Standards</span> -
+                    High-quality roleplay and operations
+                  </li>
+                  <li>
+                    <span class="accent">Diverse Roles</span> - Multiple
+                    departments and specializations
+                  </li>
+                  <li>
+                    <span class="accent">Active Community</span> - Join our
+                    5290+ strong social media family
+                  </li>
+                  <li>
+                    <span class="accent">Regular Training</span> - Learn from
+                    experienced officers and advance your career
+                  </li>
+                </ul>
+              </div>
+              <div class="stats-container">
+                <div class="stat-card">
+                  <div class="stat-number">5290+</div>
+                  <div class="stat-label">Followers</div>
+                </div>
+                <div class="stat-card">
+                  <div class="stat-number">24/7</div>
+                  <div class="stat-label">Active Patrols</div>
+                </div>
+                <div class="stat-card">
+                  <div class="stat-number">Multiple</div>
+                  <div class="stat-label">Departments</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Staff Section (loaded from staff/ folder) -->
+      <div id="staff-root"></div>
+
+      <!-- Announcements Section -->
+      <section id="announcements" class="section">
+        <h2>Latest Announcements</h2>
+        <div class="announcements-container"></div>
+      </section>
+
+      <!-- Events Section -->
+      <section id="events" class="section">
+        <h2>Upcoming Events</h2>
+        <div class="events-container"></div>
+      </section>
+
+      <!-- Links Section -->
+      <section id="links" class="section">
+        <h2>Important Links</h2>
+        <div class="links-container"></div>
+      </section>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="staff/staff-data.js"></script>
+    <script src="staff/staff.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
